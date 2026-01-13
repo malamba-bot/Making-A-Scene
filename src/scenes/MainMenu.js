@@ -21,7 +21,8 @@ class MainMenu extends Phaser.Scene {
         }
         console.log(playerStats);
         // Start a new scene, calling its name in the config we passed to
-        // Phaser.Game() 
+        // Phaser.Game(). The object literal we passed will be given to the
+        // init() of the called scene
         this.scene.start('playScene', playerStats);
     }
 }
